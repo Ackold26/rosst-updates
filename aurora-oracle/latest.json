@@ -1,8 +1,8 @@
 {
-  "version": "0.5.8",
-  "download_url": "https://github.com/Ackold26/aurora-releases/releases/download/v0.5.8-oracle/Aurora.AI.Synthetic.Research_0.5.8_x64-setup.exe",
-  "checksum": "sha256:6570cc1173bd900d709e2280ac20122b74fc87fabe5becbafc3161d08fa31aec",
-  "release_notes": "v0.5.8: видимое имя «Synthetic Research»; сверка чисел и цитат в отчёте точнее; обновлена справка",
-  "mandatory": false,
+  "version": "0.5.9",
+  "download_url": "https://github.com/Ackold26/aurora-releases/releases/download/v0.5.9-oracle/Aurora.AI.Synthetic.Research_0.5.9_x64-setup.exe",
+  "checksum": "sha256:d4a23778cd8a4bfa5f2e47aad08ae52a3a226cbf60dc5c556c9ee9828e422f39",
+  "release_notes": "v0.5.9: тесты позиционирования и коммуникационной стратегии вместо общего теста стратегии; точнее сверка чисел и цитат в отчёте; надёжнее облачный режим с большими файлами; обновлены справка и методика",
+  "mandatory": true,
   "min_version": "0.3.2"
 }
