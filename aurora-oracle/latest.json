@@ -1,8 +1,8 @@
 {
-  "version": "0.5.9",
-  "download_url": "https://github.com/Ackold26/aurora-releases/releases/download/v0.5.9-oracle/Aurora.AI.Synthetic.Research_0.5.9_x64-setup.exe",
-  "checksum": "sha256:d4a23778cd8a4bfa5f2e47aad08ae52a3a226cbf60dc5c556c9ee9828e422f39",
-  "release_notes": "v0.5.9: тесты позиционирования и коммуникационной стратегии вместо общего теста стратегии; точнее сверка чисел и цитат в отчёте; надёжнее облачный режим с большими файлами; обновлены справка и методика",
+  "version": "0.5.10",
+  "download_url": "https://github.com/Ackold26/aurora-releases/releases/download/v0.5.10-oracle/Aurora.AI.Synthetic.Research_0.5.10_x64-setup.exe",
+  "checksum": "sha256:f3b7e7bc0f963f594df3fc3f8c56b20cff8d55d5c329785b3e354168f16360ab",
+  "release_notes": "v0.5.10: новый вид отчётов – шрифты Play и Onest вложены в Word и PowerPoint, новая обложка, титул и подвал, иллюстрации из новой библиотеки; «Индекс устойчивости выводов» вместо прежнего индекса достоверности; фирменная строка с логотипом на листах Excel; справка – адрес synthetic-research.pro",
   "mandatory": true,
   "min_version": "0.3.2"
 }
