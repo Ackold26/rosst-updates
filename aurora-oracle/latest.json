@@ -1,8 +1,8 @@
 {
-  "version": "0.5.10",
-  "download_url": "https://github.com/Ackold26/aurora-releases/releases/download/v0.5.10-oracle/Aurora.AI.Synthetic.Research_0.5.10_x64-setup.exe",
-  "checksum": "sha256:f3b7e7bc0f963f594df3fc3f8c56b20cff8d55d5c329785b3e354168f16360ab",
-  "release_notes": "v0.5.10: новый вид отчётов – шрифты Play и Onest вложены в Word и PowerPoint, новая обложка, титул и подвал, иллюстрации из новой библиотеки; «Индекс устойчивости выводов» вместо прежнего индекса достоверности; фирменная строка с логотипом на листах Excel; справка – адрес synthetic-research.pro",
+  "version": "0.5.11",
+  "download_url": "https://github.com/Ackold26/aurora-releases/releases/download/v0.5.11-oracle/Aurora.AI.Synthetic.Research_0.5.11_x64-setup.exe",
+  "checksum": "sha256:7c7d439dc6a703cf1d23c0ee0511bd4d75a7cf07330b6efa1d2976798cb43c81",
+  "release_notes": "v0.5.11: исправлено обновление изнутри программы – установка новой версии больше не прерывается. Новое из 0.5.10: новый вид отчётов – шрифты Play и Onest вложены в Word и PowerPoint, новая обложка, титул и подвал, иллюстрации из новой библиотеки; «Индекс устойчивости выводов» вместо прежнего индекса достоверности; фирменная строка с логотипом на листах Excel; справка – адрес synthetic-research.pro",
   "mandatory": false,
   "min_version": "0.3.2"
 }
